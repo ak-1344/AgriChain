@@ -1,0 +1,55 @@
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.log
+*.pot
+*.mo
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+.venv
+
+# macOS
+.DS_Store
+
+# model/artifact files (binary)
+*.pkl
+*.h5
+*.pt
+*.ckpt
+
+# temporary files
+*.tmp
+*.cache
+
+# Ignore static build artifacts
+static/
+templates/__pycache__/
